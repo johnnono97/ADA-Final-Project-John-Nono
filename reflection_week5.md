@@ -1,0 +1,11 @@
+1. What you have achieved so far
+Built a data pipeline that pulls bilateral trade flow data from the UN Comtrade API across four commodity categories: semiconductors, rare earth minerals, oil and gas, and grain, for the top 29 importers by trade volume according to WITS 2022 rankings, plus Ukraine which was retained for its geopolitical relevance to the 2022 Russia-Ukraine war. Computed dependency ratios for each country pair representing the fraction of a country's total imports of a commodity sourced from a single supplier. Constructed directed weighted graphs for each commodity category using NetworkX where edges represent dependency relationships weighted by ratio. Validated results against known real-world leverage relationships and all four commodity categories passed their sanity checks.
+
+2. What you are happy with
+The 2022 data year turned out to be particularly well-suited to the project's thesis. Because the Russia-Ukraine war began in February 2022, the trade data captures leverage relationships at the exact moment they were being exercised. Poland's grain dependency on Ukraine, Turkey's energy dependency on Russia, and Ireland's semiconductor dependency on Israel are examples of relationships the pipeline surfaced that align with or extend known geopolitical narratives. The dependency ratio metric is producing clean and interpretable results across all four categories.
+
+3. What you are struggling with or challenges facing next
+Working with the UN Comtrade API on a free tier introduced practical constraints around daily call limits, which required careful selection of reporters based on WITS import rankings rather than pulling global coverage. The next challenge is designing a network-level vulnerability score that aggregates a country's exposure across multiple commodities rather than looking at pairwise relationships in isolation.
+
+4. Specific feedback requested
+Whether restricting to the top 29 (30) importers by WITS 2022 trade volume plus Ukraine is a methodologically defensible decision, and whether the 5% dependency ratio threshold for including graph edges is appropriate.
