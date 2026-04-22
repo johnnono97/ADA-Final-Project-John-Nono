@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Project Proposal 2: Mapping Geopolitical Power Through Trade Dependency Networks - - 
 When a country relies heavily on one other country for something critical, like a raw 
 material or a key manufactured input, that reliance is a form of leverage. The 
@@ -60,3 +61,6 @@ compare centrality scores across commodities, highlight countries that show up a
 powerful across multiple supply chains at once, and present the shock simulation 
 results with clear before and after comparisons. The video will walk through the graph 
 live and focus on the most surprising things the model found.
+=======
+# ADA-Final-Project-John-Nono
+>>>>>>> 97a3c8922815038444ec51be3eee50baac5e4248
