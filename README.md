@@ -60,3 +60,4 @@ compare centrality scores across commodities, highlight countries that show up a
 powerful across multiple supply chains at once, and present the shock simulation 
 results with clear before and after comparisons. The video will walk through the graph 
 live and focus on the most surprising things the model found.
+
